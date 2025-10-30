@@ -17,7 +17,8 @@ int main() {
 
     } while (numDecimal > 0);
 
-    cout << "El numero en binario es: " << binario << std::endl;
+    cout << "El numero en binario es: " << binario <<endl;
 
     return 0;
 }
+
